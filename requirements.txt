@@ -1,9 +1,7 @@
 ﻿pandas
 numpy
-scikit-learn 
-math
-matplotlib.pyplot as plt
-seaborn as sns
-Axes3D
-yellowbrick.cluster
-mpl_toolkits.mplot3d
+scikit-learn
+matplotlib
+seaborn
+yellowbrick
+joblib
