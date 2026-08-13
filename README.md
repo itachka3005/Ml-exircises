@@ -32,4 +32,4 @@ python predict.py
 - \Customer Segmentation.ipynb\ — анализ данных, обучение модели
 - \predict.py\ — скрипт для предсказания сегмента нового клиента
 - \scaler.joblib\, \pca.joblib\, \kmeans.joblib\ — сохранённые обученные модели
-- \	rain (1).csv\ — исходный датасет
+- \	train (1).csv\ — исходный датасет
