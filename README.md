@@ -4,7 +4,7 @@
 
 ## Установка
 
-\\\ash
+\\\bash
 pip install -r requirements.txt
 \\\
 
@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 Запусти скрипт и введи данные клиента:
 
-\\\ash
+\\\bash
 python predict.py
 \\\
 
